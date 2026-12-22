@@ -29,6 +29,10 @@ L'interface comprend une navigation latérale, une recherche de tâches, un
 formulaire d'ajout et des cartes affichant notamment une catégorie, des
 participants et une échéance.
 
+## Démonstration
+
+![Aperçu de démonstration du tableau Taskly](./public/demo-board.svg)
+
 ## Architecture du projet
 
 ```text

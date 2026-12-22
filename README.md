@@ -33,7 +33,17 @@ participants et une échéance.
 
 ![Aperçu de démonstration du tableau Taskly](./public/demo-board.svg)
 
+![Capture d’écran de l’application Taskly](./public/demo-screenshot.png)
+
 ## Architecture du projet
+
+![Architecture technique de Taskly](./public/architecture-taskly.svg)
+
+Le fonctionnement s'exécute entièrement dans le navigateur : React gère
+l'interface et l'état des cartes, `@dnd-kit/core` permet leur déplacement, et
+`localStorage` conserve le tableau entre les visites. Vite génère les fichiers
+statiques de production dans `dist/`. Cette version ne possède ni backend, ni
+API distante, ni base de données centralisée.
 
 ```text
 web/
